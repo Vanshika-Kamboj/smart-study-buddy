@@ -1,0 +1,11 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+chroma_db/*/
+!chroma_db/.gitkeep
+data/*/
+!data/.gitkeep
+flashcards_store/*.json
+.streamlit/secrets.toml
